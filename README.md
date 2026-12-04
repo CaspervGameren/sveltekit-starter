@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1f1f1f,100:00db92&amp;height=220&amp;section=header&amp;text=SVELTEKIT%20STARTER&amp;fontSize=48&amp;fontColor=f5f5f5&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Less%20setup.%20More%20building.&amp;descAlignY=60&amp;descSize=18" alt="SvelteKit Starter — Less setup. More building." width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:1f1f1f,100:00db92&amp;height=220&amp;section=header&amp;text=CASPER%27S%20SVELTEKIT%20STARTER&amp;fontSize=34&amp;fontColor=f5f5f5&amp;animation=fadeIn&amp;fontAlignY=38&amp;desc=Less%20setup.%20More%20building.&amp;descAlignY=60&amp;descSize=18" alt="Casper's SvelteKit Starter — Less setup. More building." width="100%" />
 
   <p>A personal launchpad for building fast, polished websites.</p>
 
@@ -14,11 +14,11 @@
 
 <br />
 
-## ✦ The idea
+## The idea
 
 A reusable foundation for future projects: the essentials already wired up, a clean place to start, and room to make each site its own. Pick it up, make something good, repeat.
 
-## ⚡ Start building
+## Start building
 
 Create a repository from this template on GitHub, then clone and enter your new repository. Inside its root folder:
 
@@ -43,7 +43,7 @@ Chromium is installed on your machine, not committed to the repository. You may 
 
 > **Heads-up:** the generated `bun run test:e2e` script runs `playwright install` without specifying Chromium, so it may download additional browsers. To run just the tests after installing Chromium, use `bunx playwright test`.
 
-## ◈ The toolkit
+## The toolkit
 
 | Tool | What it brings |
 | :--- | :--- |
@@ -55,7 +55,7 @@ Chromium is installed on your machine, not committed to the repository. You may 
 | [ESLint](https://eslint.org/docs/latest/) + [Prettier](https://prettier.io/docs/) | Code checks and consistent formatting |
 | [Vite DevTools](https://devtools.vite.dev/guide/) | A closer look at development, builds and tests |
 
-## ⌘ Command centre
+## Command centre
 
 | Command | What it does |
 | :--- | :--- |
@@ -71,17 +71,21 @@ Chromium is installed on your machine, not committed to the repository. You may 
 
 The generated `test` script currently calls `npm` internally; invoking it with `bun run test` doesn't change those internal commands. Update the script if you want to use Bun throughout.
 
-## 🧪 Testing notes
+## Testing notes
 
 Vitest is set up for unit and Svelte component tests. Playwright is set up for end-to-end tests matching `*.e2e.ts` or `*.e2e.js`. The generated Playwright configuration builds the app and starts a preview server for the tests.
 
 The starter was created without Playwright demo tests, so add your own end-to-end test before expecting a test run to find one.
 
-## 🎨 Personal palette
+## Personal palette
 
-The README takes its colours from my brand: mint `hsl(160, 100%, 43%)`, black `hsl(0, 0%, 12%)`, and off-white `hsl(0, 0%, 96%)`. Source Sans 3 is my preferred font, although GitHub controls how README text is rendered. The palette here does not automatically configure the app's Tailwind theme.
+The README takes its colours from my brand: electric mint `hsl(160, 100%, 43%)`, black `hsl(0, 0%, 12%)`, and off-white `hsl(0, 0%, 96%)`. Source Sans 3 is my preferred font, although GitHub controls how README text is rendered. The palette here does not automatically configure the app's Tailwind theme.
 
-## 🚀 Ready to ship?
+## Pull requests
+
+A pull request template is included at `.github/PULL_REQUEST_TEMPLATE.md`. It prompts contributors to describe what changed, why, how it was tested and, where useful, provide screenshots. Adapt it to suit your project or team.
+
+## Ready to ship?
 
 Run `bun run check`, `bun run lint` and the relevant tests, then build with `bun run build`. This starter uses SvelteKit's automatic adapter; depending on your hosting provider, you may need a different [adapter](https://svelte.dev/docs/kit/adapters).
 
@@ -90,6 +94,6 @@ Run `bun run check`, `bun run lint` and the relevant tests, then build with `bun
 <div align="center">
   <sub>Made for the ideas that haven't been built yet.</sub>
   <br />
-  <strong>Now go make something.</strong> ✦
+  <strong>Now go make something.</strong>
   <img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:00db92,100:1f1f1f&amp;height=100&amp;section=footer" alt="" width="100%" />
 </div>
