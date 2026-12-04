@@ -7,8 +7,8 @@
 	"include": [
 		"src",
 		"vite.config.ts",
-		"prettier.config.js",
-		"eslint.config.js",
+		"prettier.config.ts",
+		"eslint.config.ts",
 		"playwright.config.ts"
 	]
 }
