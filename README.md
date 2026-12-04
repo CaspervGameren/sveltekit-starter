@@ -85,6 +85,26 @@ The README takes its colours from my brand: electric mint `hsl(160, 100%, 43%)`,
 
 A pull request template is included at `.github/PULL_REQUEST_TEMPLATE.md`. It prompts contributors to describe what changed, why, how it was tested and, where useful, provide screenshots. Adapt it to suit your project or team.
 
+## Commit messages
+
+Use the Conventional Commits style to keep the project history easy to scan:
+
+```text
+type: short description
+```
+
+| Type | When to use it |
+| :--- | :--- |
+| `feat` | Add functionality |
+| `fix` | Fix a bug |
+| `docs` | Change documentation |
+| `style` | Format code without changing its behaviour |
+| `refactor` | Restructure code without changing its intended behaviour |
+| `test` | Add or update tests |
+| `chore` | Maintain tooling or dependencies |
+
+For example: `docs: add pull request template` or `test: add homepage navigation test`. Choose a concise description that explains the change; agree on any extra conventions with your team.
+
 ## Ready to ship?
 
 Run `bun run check`, `bun run lint` and the relevant tests, then build with `bun run build`. This starter uses SvelteKit's automatic adapter; depending on your hosting provider, you may need a different [adapter](https://svelte.dev/docs/kit/adapters).
