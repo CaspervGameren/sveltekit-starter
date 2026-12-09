@@ -105,6 +105,41 @@ type: short description
 
 For example: `docs: add pull request template` or `test: add homepage navigation test`. Choose a concise description that explains the change; agree on any extra conventions with your team.
 
+## Roadmap
+
+A working plan for the starter. Items are intentionally unchecked until their progress is reviewed.
+
+### Foundation
+
+- [ ] Create a clean, replaceable starter homepage.
+- [ ] Review the existing example unit, component and end-to-end tests.
+- [ ] Make the Playwright homepage test work against the preview server.
+- [ ] Make test and server scripts consistent with the chosen Bun workflow.
+- [ ] Clarify browser installation and test file conventions in the README.
+
+### Discoverability
+
+- [ ] Build a configurable sitemap using the starter's public page URLs.
+- [ ] Decide how sitemap generation works for server and static deployments.
+- [ ] Add a sitemap reference to robots.txt and explain how to configure it.
+- [ ] Document project-specific metadata, the site URL and indexing settings.
+
+### Automation and collaboration
+
+- [ ] Run checks and tests on pull requests using GitHub Actions.
+- [ ] Save useful Playwright diagnostics when browser tests fail.
+- [ ] Review and commit the pull request template.
+- [ ] Consider automated dependency update pull requests.
+- [ ] Choose a licence and document contribution expectations.
+
+### Before v1
+
+- [ ] Create a fresh project from the template and follow the setup instructions.
+- [ ] Verify development, checks, tests, build and the sitemap in that project.
+- [ ] Review documentation and prepare release notes.
+
+Future ideas can be added as the starter develops; not every project needs every feature.
+
 ## Ready to ship?
 
 Run `bun run check`, `bun run lint` and the relevant tests, then build with `bun run build`. This starter uses SvelteKit's automatic adapter; depending on your hosting provider, you may need a different [adapter](https://svelte.dev/docs/kit/adapters).
