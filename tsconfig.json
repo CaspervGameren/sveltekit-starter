@@ -9,6 +9,7 @@
 		"vite.config.ts",
 		"prettier.config.ts",
 		"eslint.config.ts",
-		"playwright.config.ts"
+		"playwright.config.ts",
+		"tests/**/*.ts"
 	]
 }
