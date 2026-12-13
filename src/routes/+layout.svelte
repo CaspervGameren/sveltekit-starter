@@ -8,6 +8,8 @@
 
 <svelte:head>
 	<link rel="icon" href={favicon} />
+	<title>Home | SvelteKit-Starter</title>
+	<meta name="description" content="A lightweight starter for SvelteKit projects." />
 </svelte:head>
 
 {@render children()}
