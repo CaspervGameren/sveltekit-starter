@@ -4,7 +4,7 @@
 	</div>
 </header>
 
-<main>
+<main class="bg-ink">
 	<div>
 		<h2>TypeScript based template</h2>
 		<p>Leave JavaScript behind, implement type safety</p>
