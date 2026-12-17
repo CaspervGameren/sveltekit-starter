@@ -14,6 +14,10 @@
 
 <br />
 
+## Notice
+
+Moving from ESlint to OXlint as soon as Svelte templates can be parsed!
+
 ## The idea
 
 A reusable foundation for future projects: the essentials already wired up, a clean place to start, and room to make each site its own. Pick it up, make something good, repeat.
