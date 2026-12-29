@@ -1,1 +1,41 @@
 @import 'tailwindcss';
+@plugin '@iconify/tailwind4';
+
+@theme {
+	--color-brand: hsl(160.09 100% 42.55%); /* #00D991 */
+	--color-brand-muted: hsl(160 100% 37.06%); /* #00BD7E */
+	--color-brand-dark: hsl(160.33 100% 23.92%); /* #007A52 */
+
+	--color-paper: hsl(0 0% 98%); /* #F5F5F5 */
+	--color-paper-dark: hsl(0 0% 95.69%); /* #F4F4F4 */
+
+	--color-ink: hsl(0 0% 12.16%); /* #1F1F1F */
+	--color-charcoal: hsl(0 0% 18.43%); /* #2F2F2F */
+}
+
+@layer base {
+	h1,
+	h2,
+	h3,
+	h4,
+	h5,
+	h6 {
+		font-size: 2rem;
+		color: var(--color-brand-muted);
+	}
+
+	p {
+		font-size: 1.2rem;
+		color: var(--color-ink);
+	}
+}
+
+@layer components {
+	.card {
+		background: var(--color-paper);
+		padding: 12px 20px;
+		border-radius: calc(1rem * 1.841);
+		corner-shape: squircle;
+		text-align: left;
+	}
+}

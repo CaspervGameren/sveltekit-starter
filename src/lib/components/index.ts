@@ -1,0 +1,1 @@
+export { default as Usp } from './Usp.svelte';
