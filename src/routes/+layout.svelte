@@ -12,4 +12,6 @@
 	<meta name="description" content="A lightweight starter for SvelteKit projects." />
 </svelte:head>
 
-{@render children()}
+<div class="bg-paper-dark">
+	{@render children()}
+</div>
