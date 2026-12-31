@@ -1,0 +1,4 @@
+name: Feature Request
+description: Form for requesting features for Caspers sveltekit-starter
+title: '[Feature]: '
+labels: ['features']
